@@ -14,25 +14,25 @@ x install hashcat
 
 ## Code insight
 
-Total: **558,339** lines of code across **2318** files in the top 5 languages.
+Total: **558,673** lines of code across **2320** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 248,239 | 32,061 | 97,599 | 1040 |
-| CHeader | 221,549 | 11,354 | 10,853 | 386 |
+| C | 248,496 | 32,094 | 97,711 | 1041 |
+| CHeader | 221,623 | 11,379 | 10,873 | 387 |
 | Python | 54,466 | 9,214 | 26,580 | 858 |
 | Cpp | 10,328 | 269 | 1,774 | 4 |
 | Coq | 6,137 | 459 | 1,512 | 30 |
 
 ## OpenSSF Scorecard
 
-Overall score: **4.5 / 10**
+Overall score: **4.4 / 10**
 
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (2/10) — Found 7/30 approved changesets -- score normalized to 2
 - **Security-Policy** (4/10) — security policy file detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v8.1.0` (2026-11-30)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-01
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 27,442 · **Forks**: 3,648 · **Open issues**: 2,343 · **Contributors**: 215
+- **Stars**: 27,451 · **Forks**: 3,648 · **Open issues**: 2,344 · **Contributors**: 215
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 2506 · **Open PRs**: 9 · **Closed issues**: 2334 · **Open issues**: 9 · **Commits**: 11927
+- **Releases**: 30 · **Merged PRs**: 2509 · **Open PRs**: 6 · **Closed issues**: 2337 · **Open issues**: 7 · **Commits**: 11935
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 96 | 6 | 25 | 2 | 201 |
-| last60d | 2026-10-01 | 2 | 181 | 6 | 38 | 3 | 393 |
-| 90d | 2026-09-01 | 2 | 279 | 8 | 54 | 3 | 611 |
-| last180d | 2026-06-03 | 2 | 341 | 9 | 77 | 3 | 836 |
-| 360d | 2025-12-05 | 2 | 396 | 9 | 120 | 4 | 840 |
-| last720d | 2024-12-10 | 6 | 682 | 9 | 251 | 5 | 2204 |
+| 30d | 2026-11-01 | 1 | 96 | 3 | 27 | 1 | 209 |
+| last60d | 2026-10-02 | 2 | 182 | 3 | 39 | 2 | 401 |
+| 90d | 2026-09-02 | 2 | 280 | 5 | 56 | 2 | 619 |
+| last180d | 2026-06-04 | 2 | 344 | 6 | 79 | 2 | 844 |
+| 360d | 2025-12-06 | 2 | 399 | 6 | 122 | 3 | 848 |
+| last720d | 2024-12-11 | 6 | 685 | 6 | 253 | 4 | 2211 |
 
 ## Release assets
 
@@ -71,6 +71,25 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [hashcat-8.1.0.7z](https://github.com/hashcat/hashcat/releases/download/v8.1.0/hashcat-8.1.0.7z) | 22.0 MiB | `other` |
 | [hashcat-8.1.0.7z.asc](https://github.com/hashcat/hashcat/releases/download/v8.1.0/hashcat-8.1.0.7z.asc) | 488 B | `other` |
+
+## Distribution status
+
+Reported by **97** distros on [repology.org](https://repology.org/project/hashcat). **4** are ✅ on the latest upstream release, **85** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `8.0.0` | ⚠️ outdated |
+| Debian 14 | `8.0.0` | ⚠️ outdated |
+| Debian 13 | `6.2.6` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `7.1.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `6.2.6` | ⚠️ outdated |
+| Arch | `8.1.0` | ✅ latest |
+| Homebrew | `8.1.0` | ✅ latest |
+| Fedora rawhide | `8.0.0` | ⚠️ outdated |
+| Nix unstable | `7.1.2` | ⚠️ outdated |
+| Void | `7.1.2` | ⚠️ outdated |
+| Alpine edge | `6.2.6` | ⚠️ outdated |
+| openSUSE Tumbleweed | `8.0.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -81,4 +100,4 @@ Install metadata for hashcat lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:02:09Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:54:16Z._

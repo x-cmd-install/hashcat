@@ -14,25 +14,25 @@ x install hashcat
 
 ## 代码洞察
 
-合计: **558,339** 行代码（覆盖前 5 种语言、共 **2318** 个文件）。
+合计: **558,673** 行代码（覆盖前 5 种语言、共 **2320** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| C | 248,239 | 32,061 | 97,599 | 1040 |
-| CHeader | 221,549 | 11,354 | 10,853 | 386 |
+| C | 248,496 | 32,094 | 97,711 | 1041 |
+| CHeader | 221,623 | 11,379 | 10,873 | 387 |
 | Python | 54,466 | 9,214 | 26,580 | 858 |
 | Cpp | 10,328 | 269 | 1,774 | 4 |
 | Coq | 6,137 | 459 | 1,512 | 30 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4.5 / 10**
+总评分: **4.4 / 10**
 
 评分最低的几项:
 
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (2/10) — Found 7/30 approved changesets -- score normalized to 2
 - **Security-Policy** (4/10) — security policy file detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install hashcat
 ## 发布
 
 - **最新版本**: `v8.1.0` (2026-11-30)
-- **最近提交**: 2026-11-30
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 27,442 · **Fork**: 3,648 · **开放 issue**: 2,343 · **贡献者**: 215
+- **Star**: 27,451 · **Fork**: 3,648 · **开放 issue**: 2,344 · **贡献者**: 215
 
 ## 累计统计
 
-- **发布数**: 30 · **已合并 PR**: 2506 · **开放 PR**: 9 · **已关闭 issue**: 2334 · **开放 issue**: 9 · **提交数**: 11927
+- **发布数**: 30 · **已合并 PR**: 2509 · **开放 PR**: 6 · **已关闭 issue**: 2337 · **开放 issue**: 7 · **提交数**: 11935
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 96 | 6 | 25 | 2 | 201 |
-| last60d | 2026-10-01 | 2 | 181 | 6 | 38 | 3 | 393 |
-| 90d | 2026-09-01 | 2 | 279 | 8 | 54 | 3 | 611 |
-| last180d | 2026-06-03 | 2 | 341 | 9 | 77 | 3 | 836 |
-| 360d | 2025-12-05 | 2 | 396 | 9 | 120 | 4 | 840 |
-| last720d | 2024-12-10 | 6 | 682 | 9 | 251 | 5 | 2204 |
+| 30d | 2026-11-01 | 1 | 96 | 3 | 27 | 1 | 209 |
+| last60d | 2026-10-02 | 2 | 182 | 3 | 39 | 2 | 401 |
+| 90d | 2026-09-02 | 2 | 280 | 5 | 56 | 2 | 619 |
+| last180d | 2026-06-04 | 2 | 344 | 6 | 79 | 2 | 844 |
+| 360d | 2025-12-06 | 2 | 399 | 6 | 122 | 3 | 848 |
+| last720d | 2024-12-11 | 6 | 685 | 6 | 253 | 4 | 2211 |
 
 ## Release 资产
 
@@ -71,6 +71,25 @@ x install hashcat
 |------|-----:|----------|
 | [hashcat-8.1.0.7z](https://github.com/hashcat/hashcat/releases/download/v8.1.0/hashcat-8.1.0.7z) | 22.0 MiB | `other` |
 | [hashcat-8.1.0.7z.asc](https://github.com/hashcat/hashcat/releases/download/v8.1.0/hashcat-8.1.0.7z.asc) | 488 B | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/hashcat) 上共有 **97** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**85** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `8.0.0` | ⚠️ outdated |
+| Debian 14 | `8.0.0` | ⚠️ outdated |
+| Debian 13 | `6.2.6` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `7.1.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `6.2.6` | ⚠️ outdated |
+| Arch | `8.1.0` | ✅ latest |
+| Homebrew | `8.1.0` | ✅ latest |
+| Fedora rawhide | `8.0.0` | ⚠️ outdated |
+| Nix unstable | `7.1.2` | ⚠️ outdated |
+| Void | `7.1.2` | ⚠️ outdated |
+| Alpine edge | `6.2.6` | ⚠️ outdated |
+| openSUSE Tumbleweed | `8.0.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -81,4 +100,4 @@ hashcat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:02:10Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T15:54:17Z._
