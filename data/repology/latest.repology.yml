@@ -1,3 +1,24 @@
+- repo: slackbuilds
+  srcname: system/hashcat
+  visiblename: system/hashcat
+  version: 8.0.0
+  origversion: null
+  status: outdated
+  maintainers:
+    - urchlay@slackware.uk
+  categories:
+    - system
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: hashcat
+  binname: hashcat
+  visiblename: hashcat
+  version: 8.0.0
+  origversion: 1:8.0.0-1
+  status: outdated
+  summary: Multithreaded advanced password recovery utility
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: testing
   srcname: hashcat
@@ -83,8 +104,8 @@
   srcname: hashcat
   binname: hashcat
   visiblename: hashcat
-  version: 8.0.0
-  origversion: 1:8.0.0-1
+  version: 8.1.0
+  origversion: 1:8.1.0-1
   status: newest
   summary: Multithreaded advanced password recovery utility
   licenses:
@@ -108,7 +129,7 @@
   visiblename: hashcat
   version: 8.0.0
   origversion: 1:8.0.0-1
-  status: newest
+  status: outdated
   summary: Multithreaded advanced password recovery utility
   licenses:
     - MIT
@@ -120,6 +141,20 @@
   visiblename: hashcat
   version: 6.2.6
   origversion: 6.2.6+ds1-1~bpo22.04.1~ppa1
+  status: outdated
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - epsilon77@gmail.com
+  categories:
+    - net
+- repo: backbox_9
+  srcname: hashcat
+  binnames:
+    - hashcat
+    - hashcat-data
+  visiblename: hashcat
+  version: 6.2.6
+  origversion: 6.2.6+ds2-1~bpo24.04.1~ppa1
   status: outdated
   maintainers:
     - team+pkg-security@tracker.debian.org
@@ -153,7 +188,7 @@
   visiblename: Hashcat (Install)
   version: 8.0.0
   origversion: null
-  status: newest
+  status: outdated
   summary: World's fastest password cracker
 - repo: debian_11
   subrepo: bullseye/main
@@ -200,6 +235,17 @@
     - epsilon77@gmail.com
   categories:
     - misc
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: hashcat
+  binname: hashcat
+  visiblename: hashcat
+  version: 8.0.0
+  origversion: 1:8.0.0-1
+  status: outdated
+  summary: Multithreaded advanced password recovery utility
+  licenses:
+    - MIT
 - repo: debian_14
   subrepo: forky/main
   srcname: hashcat
@@ -209,7 +255,7 @@
   visiblename: hashcat
   version: 8.0.0
   origversion: 8.0.0+ds1-2
-  status: newest
+  status: outdated
   maintainers:
     - team+pkg-security@tracker.debian.org
     - epsilon@debian.org
@@ -224,7 +270,7 @@
   visiblename: hashcat
   version: 8.0.0
   origversion: 8.0.0+ds1-2
-  status: newest
+  status: outdated
   maintainers:
     - team+pkg-security@tracker.debian.org
     - epsilon@debian.org
@@ -269,30 +315,26 @@
   visiblename: hashcat
   version: 8.0.0
   origversion: 8.0.0+ds1-2
-  status: newest
+  status: outdated
   maintainers:
     - team+pkg-security@tracker.debian.org
     - epsilon@debian.org
   categories:
     - misc
-- repo: fedora_39
-  subrepo: release
+- repo: openmandriva_6_0
+  subrepo: unsupported/release
   srcname: hashcat
-  binnames:
-    - hashcat
-    - hashcat-devel
-    - hashcat-doc
-    - hashcat-debuginfo
-    - hashcat-debugsource
   visiblename: hashcat
-  version: 6.2.6
-  origversion: 6.2.6-3.fc39
+  version: 5.1.0
+  origversion: 5.1.0-1
   status: outdated
-  summary: Advanced password recovery utility
+  summary: CPU-based password recovery utility
+  maintainers:
+    - nobodydead@gmail.com
   licenses:
-    - MIT AND LicenseRef-Fedora-Public-Domain
+    - MIT
   categories:
-    - Unspecified
+    - Productivity/Security
 - repo: fedora_40
   subrepo: release
   srcname: hashcat
@@ -399,8 +441,8 @@
     - hashcat-devel
     - hashcat-doc
   visiblename: hashcat
-  version: 7.1.2
-  origversion: 7.1.2-6.fc45
+  version: 8.0.0
+  origversion: 8.0.0-1.fc46
   status: outdated
   summary: Advanced password recovery utility
   licenses:
@@ -445,6 +487,42 @@
     - MIT
   categories:
     - app-crypt
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: hashcat
+  binname: hashcat
+  visiblename: hashcat
+  version: 8.1.0
+  origversion: 1:8.1.0-1
+  status: newest
+  summary: Multithreaded advanced password recovery utility
+  licenses:
+    - MIT
+- repo: nix_stable_24_05
+  srcname: hashcat
+  visiblename: hashcat
+  version: 6.2.6
+  origversion: null
+  status: outdated
+  summary: Fast password cracker
+  maintainers:
+    - felix@albrigtsen.it
+    - kierdavis@gmail.com
+    - zimbatm@zimbatm.com
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: hashcat
+  visiblename: hashcat
+  version: 6.2.6
+  origversion: null
+  status: outdated
+  summary: Fast password cracker
+  maintainers:
+    - felix@albrigtsen.it
+    - zimbatm@zimbatm.com
+  licenses:
+    - MIT
 - repo: gentoo
   srcname: app-crypt/hashcat
   visiblename: app-crypt/hashcat
@@ -476,7 +554,7 @@
   visiblename: app-crypt/hashcat
   version: 8.0.0
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - zerochaos@gentoo.org
   categories:
@@ -492,7 +570,7 @@
 - repo: homebrew
   srcname: hashcat
   visiblename: hashcat
-  version: 8.0.0
+  version: 8.1.0
   origversion: null
   status: newest
   summary: World's fastest and most advanced password recovery utility
@@ -512,7 +590,7 @@
   visiblename: hashcat
   version: 8.0.0
   origversion: 8.0.0+ds1-2
-  status: newest
+  status: outdated
   maintainers:
     - team+pkg-security@tracker.debian.org
     - epsilon@debian.org
@@ -531,20 +609,6 @@
     - MIT
   categories:
     - app-crypt
-- repo: openmandriva_rolling
-  subrepo: unsupported/release
-  srcname: hashcat
-  visiblename: hashcat
-  version: 5.1.0
-  origversion: 5.1.0-1
-  status: outdated
-  summary: CPU-based password recovery utility
-  maintainers:
-    - nobodydead@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - Productivity/Security
 - repo: liguros_stable
   srcname: app-crypt/hashcat
   visiblename: app-crypt/hashcat
@@ -584,6 +648,21 @@
     - MIT
   categories:
     - app-crypt
+- repo: raspbian_stable
+  subrepo: main
+  srcname: hashcat
+  binnames:
+    - hashcat
+    - hashcat-data
+  visiblename: hashcat
+  version: 6.2.6
+  origversion: 6.2.6+ds2-1
+  status: outdated
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - epsilon77@gmail.com
+  categories:
+    - misc
 - repo: liguros_develop
   srcname: app-crypt/hashcat
   visiblename: app-crypt/hashcat
@@ -597,20 +676,6 @@
     - MIT
   categories:
     - app-crypt
-- repo: openmandriva_cooker
-  subrepo: unsupported/release
-  srcname: hashcat
-  visiblename: hashcat
-  version: 5.1.0
-  origversion: 5.1.0-1
-  status: outdated
-  summary: CPU-based password recovery utility
-  maintainers:
-    - nobodydead@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - Productivity/Security
 - repo: liguros_develop
   srcname: app-crypt/hashcat
   visiblename: app-crypt/hashcat
@@ -643,7 +708,7 @@
   visiblename: hashcat
   version: 8.0.0
   origversion: null
-  status: newest
+  status: outdated
   summary: World's fastest and most advanced password recovery utility.
   maintainers:
     - gaming-hacker@github
@@ -653,64 +718,6 @@
     - MIT
   categories:
     - security
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: hashcat
-  binname: hashcat
-  visiblename: hashcat
-  version: 8.0.0
-  origversion: 1:8.0.0-1
-  status: newest
-  summary: Multithreaded advanced password recovery utility
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: hashcat
-  binname: hashcat
-  visiblename: hashcat
-  version: 8.0.0
-  origversion: 1:8.0.0-1
-  status: newest
-  summary: Multithreaded advanced password recovery utility
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: hashcat
-  binname: hashcat
-  visiblename: hashcat
-  version: 8.0.0
-  origversion: 1:8.0.0-1
-  status: newest
-  summary: Multithreaded advanced password recovery utility
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
-  srcname: hashcat
-  visiblename: hashcat
-  version: 6.2.6
-  origversion: null
-  status: outdated
-  summary: Fast password cracker
-  maintainers:
-    - felix@albrigtsen.it
-    - kierdavis@gmail.com
-    - zimbatm@zimbatm.com
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: hashcat
-  visiblename: hashcat
-  version: 6.2.6
-  origversion: null
-  status: outdated
-  summary: Fast password cracker
-  maintainers:
-    - felix@albrigtsen.it
-    - zimbatm@zimbatm.com
-  licenses:
-    - MIT
 - repo: nix_stable_25_05
   srcname: hashcat
   visiblename: hashcat
@@ -759,7 +766,36 @@
     - zimbatm@zimbatm.com
   licenses:
     - MIT
-- repo: openmandriva_6_0
+- repo: raspbian_testing
+  subrepo: main
+  srcname: hashcat
+  binnames:
+    - hashcat
+    - hashcat-data
+  visiblename: hashcat
+  version: 7.1.2
+  origversion: 7.1.2+ds1-4
+  status: outdated
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - epsilon@debian.org
+  categories:
+    - misc
+- repo: openmandriva_rolling
+  subrepo: unsupported/release
+  srcname: hashcat
+  visiblename: hashcat
+  version: 5.1.0
+  origversion: 5.1.0-1
+  status: outdated
+  summary: CPU-based password recovery utility
+  maintainers:
+    - nobodydead@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - Productivity/Security
+- repo: openmandriva_cooker
   subrepo: unsupported/release
   srcname: hashcat
   visiblename: hashcat
@@ -809,7 +845,7 @@
   visiblename: hashcat
   version: 8.0.0
   origversion: 8.0.0-1.1
-  status: newest
+  status: outdated
   summary: CPU-based password recovery utility
   licenses:
     - GPL-2.0-or-later AND MIT
@@ -825,8 +861,8 @@
     - hashcat-devel
   visiblename: hashcat
   version: 8.0.0
-  origversion: 8.0.0-2.13
-  status: newest
+  origversion: 8.0.0-2.22
+  status: outdated
   summary: CPU-based password recovery utility
   licenses:
     - GPL-2.0-or-later AND MIT
@@ -839,7 +875,7 @@
   visiblename: hashcat
   version: 8.0.0
   origversion: 1:8.0.0-1
-  status: newest
+  status: outdated
   summary: Multithreaded advanced password recovery utility
   licenses:
     - MIT
@@ -927,7 +963,7 @@
   visiblename: security/hashcat
   version: 8.0.0
   origversion: null
-  status: newest
+  status: outdated
   summary: World's fastest and most advanced password recovery utility
   maintainers:
     - pkgsrc-users@netbsd.org
@@ -978,36 +1014,6 @@
     - epsilon77@gmail.com
   categories:
     - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: hashcat
-  binnames:
-    - hashcat
-    - hashcat-data
-  visiblename: hashcat
-  version: 6.2.6
-  origversion: 6.2.6+ds2-1
-  status: outdated
-  maintainers:
-    - team+pkg-security@tracker.debian.org
-    - epsilon77@gmail.com
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: hashcat
-  binnames:
-    - hashcat
-    - hashcat-data
-  visiblename: hashcat
-  version: 7.1.2
-  origversion: 7.1.2+ds1-4
-  status: outdated
-  maintainers:
-    - team+pkg-security@tracker.debian.org
-    - epsilon@debian.org
-  categories:
-    - misc
 - repo: rosa_2019_1
   subrepo: contrib/release
   srcname: hashcat
@@ -1044,21 +1050,11 @@
   subrepo: main
   binname: hashcat
   visiblename: hashcat
-  version: 8.0.0
+  version: 8.1.0
   origversion: null
   status: newest
   licenses:
     - MIT
-- repo: slackbuilds
-  srcname: system/hashcat
-  visiblename: system/hashcat
-  version: 8.0.0
-  origversion: null
-  status: newest
-  maintainers:
-    - urchlay@slackware.uk
-  categories:
-    - system
 - repo: solus
   srcname: hashcat
   binname: hashcat
@@ -1116,7 +1112,7 @@
   visiblename: hashcat
   version: 8.0.0
   origversion: null
-  status: newest
+  status: outdated
   summary: World's fastest and most advanced password recovery utility
   maintainers:
     - rene@exactco.de
@@ -1130,7 +1126,7 @@
   visiblename: hashcat
   version: 8.0.0
   origversion: null
-  status: newest
+  status: outdated
   summary: World's fastest and most advanced password recovery utility
   maintainers:
     - termux-user-repository@github
@@ -1287,7 +1283,7 @@
   visiblename: Hashcat
   version: 8.0.0
   origversion: null
-  status: newest
+  status: outdated
   summary: password cracking tool
   licenses:
     - MIT License
@@ -1300,17 +1296,3 @@
   summary: World's fastest and most advanced password recovery utility.
   licenses:
     - MIT
-- repo: backbox_9
-  srcname: hashcat
-  binnames:
-    - hashcat
-    - hashcat-data
-  visiblename: hashcat
-  version: 6.2.6
-  origversion: 6.2.6+ds2-1~bpo24.04.1~ppa1
-  status: outdated
-  maintainers:
-    - team+pkg-security@tracker.debian.org
-    - epsilon77@gmail.com
-  categories:
-    - net
