@@ -14,13 +14,13 @@ x install hashcat
 
 ## Code insight
 
-Total: **561,156** lines of code across **2342** files in the top 5 languages.
+Total: **563,696** lines of code across **2352** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 250,177 | 32,371 | 98,464 | 1051 |
-| CHeader | 221,639 | 11,395 | 10,885 | 387 |
-| Python | 55,248 | 9,428 | 27,099 | 870 |
+| C | 251,822 | 32,544 | 99,213 | 1056 |
+| CHeader | 221,641 | 11,398 | 10,887 | 387 |
+| Python | 56,140 | 9,578 | 27,646 | 875 |
 | Cpp | 10,328 | 269 | 1,774 | 4 |
 | Coq | 6,137 | 459 | 1,512 | 30 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v8.1.0` (2026-11-30)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-06
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 27,470 · **Forks**: 3,651 · **Open issues**: 2,344 · **Contributors**: 217
+- **Stars**: 27,473 · **Forks**: 3,652 · **Open issues**: 2,345 · **Contributors**: 217
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 2512 · **Open PRs**: 6 · **Closed issues**: 2338 · **Open issues**: 6 · **Commits**: 11954
+- **Releases**: 30 · **Merged PRs**: 2513 · **Open PRs**: 5 · **Closed issues**: 2338 · **Open issues**: 7 · **Commits**: 11961
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 88 | 3 | 24 | 0 | 228 |
-| last60d | 2026-10-06 | 2 | 172 | 3 | 40 | 0 | 420 |
-| 90d | 2026-09-06 | 2 | 272 | 5 | 56 | 1 | 638 |
-| last180d | 2026-06-08 | 2 | 347 | 6 | 78 | 1 | 863 |
-| 360d | 2025-12-10 | 2 | 402 | 6 | 122 | 2 | 867 |
-| last720d | 2024-12-15 | 6 | 688 | 6 | 254 | 3 | 2230 |
+| 30d | 2026-11-06 | 1 | 88 | 2 | 24 | 1 | 170 |
+| last60d | 2026-10-07 | 2 | 168 | 2 | 39 | 1 | 375 |
+| 90d | 2026-09-07 | 2 | 272 | 4 | 54 | 2 | 588 |
+| last180d | 2026-06-09 | 2 | 348 | 5 | 78 | 2 | 870 |
+| 360d | 2025-12-11 | 2 | 403 | 5 | 120 | 3 | 874 |
+| last720d | 2024-12-16 | 6 | 689 | 5 | 253 | 4 | 2237 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for hashcat lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:30:42Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:16:27Z._
