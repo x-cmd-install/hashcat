@@ -14,13 +14,13 @@ x install hashcat
 
 ## Code insight
 
-Total: **565,644** lines of code across **2364** files in the top 5 languages.
+Total: **566,258** lines of code across **2370** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 252,750 | 32,701 | 99,662 | 1060 |
+| C | 253,005 | 32,726 | 99,777 | 1062 |
 | CHeader | 221,644 | 11,398 | 10,889 | 387 |
-| Python | 57,081 | 9,770 | 28,241 | 883 |
+| Python | 57,435 | 9,843 | 28,467 | 887 |
 | Cpp | 10,328 | 269 | 1,774 | 4 |
 | Coq | 6,137 | 459 | 1,512 | 30 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v8.1.0` (2026-11-30)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 27,491 · **Forks**: 3,655 · **Open issues**: 2,351 · **Contributors**: 218
+- **Stars**: 27,503 · **Forks**: 3,657 · **Open issues**: 2,354 · **Contributors**: 218
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 2521 · **Open PRs**: 7 · **Closed issues**: 2344 · **Open issues**: 7 · **Commits**: 11982
+- **Releases**: 30 · **Merged PRs**: 2521 · **Open PRs**: 8 · **Closed issues**: 2345 · **Open issues**: 9 · **Commits**: 11986
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 72 | 4 | 28 | 1 | 191 |
-| last60d | 2026-10-10 | 2 | 159 | 4 | 45 | 1 | 396 |
-| 90d | 2026-09-10 | 2 | 276 | 6 | 61 | 2 | 609 |
-| last180d | 2026-06-12 | 2 | 355 | 7 | 85 | 2 | 891 |
-| 360d | 2025-12-14 | 2 | 411 | 7 | 126 | 3 | 895 |
-| last720d | 2024-12-19 | 6 | 697 | 7 | 259 | 4 | 2258 |
+| 30d | 2026-11-10 | 1 | 72 | 5 | 29 | 3 | 195 |
+| last60d | 2026-10-11 | 2 | 158 | 5 | 45 | 3 | 400 |
+| 90d | 2026-09-11 | 2 | 265 | 7 | 62 | 4 | 613 |
+| last180d | 2026-06-13 | 2 | 355 | 8 | 86 | 4 | 895 |
+| 360d | 2025-12-15 | 2 | 410 | 8 | 126 | 5 | 899 |
+| last720d | 2024-12-20 | 6 | 697 | 8 | 260 | 6 | 2262 |
 
 ## Release assets
 
@@ -71,25 +71,6 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [hashcat-8.1.0.7z](https://github.com/hashcat/hashcat/releases/download/v8.1.0/hashcat-8.1.0.7z) | 22.0 MiB | `other` |
 | [hashcat-8.1.0.7z.asc](https://github.com/hashcat/hashcat/releases/download/v8.1.0/hashcat-8.1.0.7z.asc) | 488 B | `other` |
-
-## Distribution status
-
-Reported by **96** distros on [repology.org](https://repology.org/project/hashcat). **17** are ✅ on the latest upstream release, **71** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `8.1.0` | ✅ latest |
-| Debian 14 | `8.0.0` | ⚠️ outdated |
-| Debian 13 | `6.2.6` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `7.1.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `6.2.6` | ⚠️ outdated |
-| Arch | `8.1.0` | ✅ latest |
-| Homebrew | `8.1.0` | ✅ latest |
-| Fedora rawhide | `8.0.0` | ⚠️ outdated |
-| Nix unstable | `7.1.2` | ⚠️ outdated |
-| Void | `7.1.2` | ⚠️ outdated |
-| Alpine edge | `6.2.6` | ⚠️ outdated |
-| openSUSE Tumbleweed | `8.0.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -100,4 +81,4 @@ Install metadata for hashcat lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:07:51Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:29:38Z._
