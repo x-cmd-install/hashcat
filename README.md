@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v8.1.0` (2026-11-30)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-29
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 27,627 · **Forks**: 3,677 · **Open issues**: 2,366 · **Contributors**: 225
+- **Stars**: 27,645 · **Forks**: 3,678 · **Open issues**: 2,366 · **Contributors**: 225
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 2532 · **Open PRs**: 5 · **Closed issues**: 2355 · **Open issues**: 11 · **Commits**: 12076
+- **Releases**: 30 · **Merged PRs**: 2532 · **Open PRs**: 5 · **Closed issues**: 2355 · **Open issues**: 11 · **Commits**: 12079
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 25 | 2 | 18 | 7 | 133 |
-| last60d | 2026-10-29 | 1 | 128 | 2 | 44 | 7 | 366 |
-| 90d | 2026-09-29 | 2 | 211 | 3 | 58 | 8 | 558 |
-| last180d | 2026-07-01 | 2 | 366 | 5 | 92 | 8 | 984 |
-| 360d | 2026-01-02 | 2 | 419 | 5 | 129 | 8 | 989 |
-| last720d | 2025-01-07 | 6 | 705 | 5 | 266 | 8 | 2349 |
+| 30d | 2026-11-29 | 1 | 23 | 2 | 17 | 7 | 136 |
+| last60d | 2026-10-30 | 1 | 128 | 2 | 44 | 7 | 369 |
+| 90d | 2026-09-30 | 2 | 209 | 3 | 57 | 8 | 561 |
+| last180d | 2026-07-02 | 2 | 365 | 5 | 92 | 8 | 987 |
+| 360d | 2026-01-03 | 2 | 419 | 5 | 129 | 8 | 992 |
+| last720d | 2025-01-08 | 6 | 705 | 5 | 266 | 8 | 2351 |
 
 ## Release assets
 
@@ -71,25 +71,6 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [hashcat-8.1.0.7z](https://github.com/hashcat/hashcat/releases/download/v8.1.0/hashcat-8.1.0.7z) | 22.0 MiB | `other` |
 | [hashcat-8.1.0.7z.asc](https://github.com/hashcat/hashcat/releases/download/v8.1.0/hashcat-8.1.0.7z.asc) | 488 B | `other` |
-
-## Distribution status
-
-Reported by **96** distros on [repology.org](https://repology.org/project/hashcat). **27** are ✅ on the latest upstream release, **60** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `8.1.0` | ✅ latest |
-| Debian 14 | `8.1.0` | ✅ latest |
-| Debian 13 | `6.2.6` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `7.1.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `6.2.6` | ⚠️ outdated |
-| Arch | `8.1.0` | ✅ latest |
-| Homebrew | `8.1.0` | ✅ latest |
-| Fedora rawhide | `8.0.0` | ⚠️ outdated |
-| Nix unstable | `7.1.2` | ⚠️ outdated |
-| Void | `7.1.2` | ⚠️ outdated |
-| Alpine edge | `8.1.0` | ✅ latest |
-| openSUSE Tumbleweed | `8.0.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -100,4 +81,4 @@ Install metadata for hashcat lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T05:59:43Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:01:28Z._

@@ -43,27 +43,27 @@ x install hashcat
 ## 发布
 
 - **最新版本**: `v8.1.0` (2026-11-30)
-- **最近提交**: 2026-12-28
+- **最近提交**: 2026-12-29
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 27,627 · **Fork**: 3,677 · **开放 issue**: 2,366 · **贡献者**: 225
+- **Star**: 27,645 · **Fork**: 3,678 · **开放 issue**: 2,366 · **贡献者**: 225
 
 ## 累计统计
 
-- **发布数**: 30 · **已合并 PR**: 2532 · **开放 PR**: 5 · **已关闭 issue**: 2355 · **开放 issue**: 11 · **提交数**: 12076
+- **发布数**: 30 · **已合并 PR**: 2532 · **开放 PR**: 5 · **已关闭 issue**: 2355 · **开放 issue**: 11 · **提交数**: 12079
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 25 | 2 | 18 | 7 | 133 |
-| last60d | 2026-10-29 | 1 | 128 | 2 | 44 | 7 | 366 |
-| 90d | 2026-09-29 | 2 | 211 | 3 | 58 | 8 | 558 |
-| last180d | 2026-07-01 | 2 | 366 | 5 | 92 | 8 | 984 |
-| 360d | 2026-01-02 | 2 | 419 | 5 | 129 | 8 | 989 |
-| last720d | 2025-01-07 | 6 | 705 | 5 | 266 | 8 | 2349 |
+| 30d | 2026-11-29 | 1 | 23 | 2 | 17 | 7 | 136 |
+| last60d | 2026-10-30 | 1 | 128 | 2 | 44 | 7 | 369 |
+| 90d | 2026-09-30 | 2 | 209 | 3 | 57 | 8 | 561 |
+| last180d | 2026-07-02 | 2 | 365 | 5 | 92 | 8 | 987 |
+| 360d | 2026-01-03 | 2 | 419 | 5 | 129 | 8 | 992 |
+| last720d | 2025-01-08 | 6 | 705 | 5 | 266 | 8 | 2351 |
 
 ## Release 资产
 
@@ -71,25 +71,6 @@ x install hashcat
 |------|-----:|----------|
 | [hashcat-8.1.0.7z](https://github.com/hashcat/hashcat/releases/download/v8.1.0/hashcat-8.1.0.7z) | 22.0 MiB | `other` |
 | [hashcat-8.1.0.7z.asc](https://github.com/hashcat/hashcat/releases/download/v8.1.0/hashcat-8.1.0.7z.asc) | 488 B | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/hashcat) 上共有 **96** 个发行版报告此项目。**27** 个 ✅ 已是最新上游版本，**60** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `8.1.0` | ✅ latest |
-| Debian 14 | `8.1.0` | ✅ latest |
-| Debian 13 | `6.2.6` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `7.1.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `6.2.6` | ⚠️ outdated |
-| Arch | `8.1.0` | ✅ latest |
-| Homebrew | `8.1.0` | ✅ latest |
-| Fedora rawhide | `8.0.0` | ⚠️ outdated |
-| Nix unstable | `7.1.2` | ⚠️ outdated |
-| Void | `7.1.2` | ⚠️ outdated |
-| Alpine edge | `8.1.0` | ✅ latest |
-| openSUSE Tumbleweed | `8.0.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -100,4 +81,4 @@ hashcat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T05:59:44Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:01:31Z._
